@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Reuters Business",
+    "url": "https://feeds.reuters.com/reuters/businessNews",
+    "category": "global",
+    "trust_weight": 1.0
+  },
+  {
+    "name": "Reuters World",
+    "url": "https://feeds.reuters.com/Reuters/worldNews",
+    "category": "global",
+    "trust_weight": 0.95
+  },
+  {
+    "name": "CNBC Markets",
+    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "category": "global",
+    "trust_weight": 0.85
+  },
+  {
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+    "category": "global",
+    "trust_weight": 0.82
+  },
+  {
+    "name": "Yonhap Economy",
+    "url": "https://www.yna.co.kr/rss/economy.xml",
+    "category": "domestic",
+    "trust_weight": 0.92
+  },
+  {
+    "name": "Yonhap Market+",
+    "url": "https://www.yna.co.kr/rss/marketplus.xml",
+    "category": "domestic",
+    "trust_weight": 0.9
+  }
+]
+

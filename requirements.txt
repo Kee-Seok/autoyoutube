@@ -1,0 +1,13 @@
+edge-tts>=7.0.0
+feedparser>=6.0.11
+google-api-python-client>=2.170.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+imageio-ffmpeg>=0.5.1
+openai>=1.109.0
+Pillow>=10.4.0
+python-dotenv>=1.0.1
+requests>=2.32.3
+trafilatura>=1.12.2
+yfinance>=0.2.54
+

@@ -1,0 +1,24 @@
+{
+  "indexes": [
+    {"ticker": "^KS11", "label": "KOSPI", "market": "KR"},
+    {"ticker": "^KQ11", "label": "KOSDAQ", "market": "KR"},
+    {"ticker": "^GSPC", "label": "S&P 500", "market": "US"},
+    {"ticker": "^IXIC", "label": "NASDAQ", "market": "US"},
+    {"ticker": "^DJI", "label": "Dow Jones", "market": "US"}
+  ],
+  "stocks": [
+    {"ticker": "005930.KS", "label": "삼성전자", "market": "KR", "aliases": ["삼성전자", "Samsung Electronics", "Samsung"]},
+    {"ticker": "000660.KS", "label": "SK하이닉스", "market": "KR", "aliases": ["SK하이닉스", "SK Hynix"]},
+    {"ticker": "035420.KS", "label": "NAVER", "market": "KR", "aliases": ["네이버", "NAVER"]},
+    {"ticker": "373220.KS", "label": "LG에너지솔루션", "market": "KR", "aliases": ["LG에너지솔루션", "LG Energy Solution"]},
+    {"ticker": "005380.KS", "label": "현대차", "market": "KR", "aliases": ["현대차", "Hyundai Motor"]},
+    {"ticker": "NVDA", "label": "NVIDIA", "market": "US", "aliases": ["NVIDIA", "엔비디아"]},
+    {"ticker": "MSFT", "label": "Microsoft", "market": "US", "aliases": ["Microsoft", "마이크로소프트"]},
+    {"ticker": "AAPL", "label": "Apple", "market": "US", "aliases": ["Apple", "애플"]},
+    {"ticker": "AMD", "label": "AMD", "market": "US", "aliases": ["AMD"]},
+    {"ticker": "META", "label": "Meta", "market": "US", "aliases": ["Meta", "메타"]},
+    {"ticker": "GOOGL", "label": "Alphabet", "market": "US", "aliases": ["Alphabet", "Google", "구글"]},
+    {"ticker": "TSLA", "label": "Tesla", "market": "US", "aliases": ["Tesla", "테슬라"]}
+  ]
+}
+
